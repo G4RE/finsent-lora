@@ -1,0 +1,7 @@
+seed: 42
+train_frac: 0.70
+val_frac: 0.15
+test_frac: 0.15
+fiqa_neutral_band: 0.1     # |score| <= 0.1 -> neutral
+fiqa_headlines_only: true
+out_dir: data/splits
